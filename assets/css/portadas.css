@@ -1,0 +1,36 @@
+/* ==========================================================
+   Portadas reales sobre los libros 3D del index.
+   Se carga DESPUÉS de main.css. Solo afecta a .book-cover.con-portada
+   (El libro que susurra queda con su tapa original).
+   ========================================================== */
+
+.book-cover.con-portada {
+  overflow: hidden;
+  background: #1b1f4b;
+}
+
+.book-cover.con-portada .cover-photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: inherit;
+  z-index: 0;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+/* La portada ya trae ilustración y título: se ocultan emoji, líneas y título de la tapa CSS */
+.book-cover.con-portada .cover-lines,
+.book-cover.con-portada .cover-top,
+.book-cover.con-portada .cover-body {
+  display: none;
+}
+
+/* La reseña que aparece al pasar el mouse queda por encima de la imagen */
+.book-cover.con-portada .book-review {
+  z-index: 2;
+}
